@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "55JJKC5XZW.com.DaisukeInoue.iMenu",
+        "paths": [
+          "/mealmate.invite_follow/invite/*"
+        ]
+      }
+    ]
+  }
+}
